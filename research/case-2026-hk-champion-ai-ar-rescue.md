@@ -5,71 +5,108 @@
 
 ## 一句话概括
 
-香港青年协会李兆基书院（HKFYG Lee Shau Kee College）的学生团队设计了一套 **AI + AR（增强现实）救援系统**，让消防员等一线救援人员在浓烟、低能见度的现场"看得见、联系得上"。这个项目获得 2026 年 Otis Made to Move Communities（MTMC）全球并列冠军 [1][2]。
+香港青年协会李兆基书院的 Team A 设计了一套 **AI + AR（增强现实）系统**，帮助消防员等前线救援人员在浓烟、能见度极低的环境中"看清前方并保持联系"。他们先拿下大中华区冠军，再在全球总决赛中与希腊团队并列全球冠军 [1][2][6]。
 
 ## 比赛背景
 
 | 项目 | 内容 | 来源 |
 |---|---|---|
-| 比赛 | Otis Made to Move Communities™ 2026 全球学生挑战赛 | [1][2] |
-| 当年主题 | 自然灾害（natural disasters） | [1][4] |
-| 参赛规模 | 14 个国家和地区、18 所学校、200 多名高中生 | [4] |
-| 结果公布 | 2026 年 5 月 6 日（Otis 英文新闻稿）；Otis 香港中文新闻稿发于 5 月 7 日 | [2][3][6] |
+| 比赛 | Otis Made to Move Communities™ 第六届全球学生挑战赛（2025–2026） | [1][2] |
+| 当年主题 | 自然灾害：用 STEM 和 AI 帮助社区及前线救援人员应对自然灾害 | [1] |
+| 参赛规模 | 14 个国家和地区、18 所学校、200 多名中学生；150 多名 Otis 导师参与指导 | [1] |
+| 评审流程 | 先在四大区（美洲、亚太、大中华、EMEA）评审，再进入全球总决赛；全球总决赛由 Otis 执行领导团队成员评审 | [1] |
+| 结果公布 | 2026 年 5 月 6 日（Otis 英文新闻稿）；Otis 香港中文新闻稿发于 5 月 7 日 | [1][3][4] |
 
-## 项目内容
+## 冠军项目（Team A）
 
-| 项目 | 内容 | 来源 |
+### 解决什么问题
+
+- **使用者**：前线救援人员，特别是消防员 [1][2]
+- **场景**：充满浓烟、能见度极低的现场。团队把范围收窄到香港常见的**山火和建筑物火灾** [2]
+- **痛点从哪来**：团队亲自访问了前线消防员，得知他们在火场烟雾里"往往會失去方向感甚至時間感"。团队成员目睹大埔火灾造成的破坏，也更坚定了这个方向 [2]
+
+### 方案做什么
+
+| 功能 | 内容 | 来源 |
 |---|---|---|
-| 学校 | 香港青年协会李兆基书院 | [1][2] |
-| 使用者 | 一线救援人员（first responders），如消防员 | [1][2] |
-| 使用场景 | 烟雾弥漫、能见度低的灾害现场 | [1][2] |
-| 核心技术 | AI 与增强现实（AR）结合 | [1][2] |
-| 功能目标 1：可视性 | 提供实时可视性（real-time visibility），帮助救援人员在浓烟中看清环境 | [7] |
-| 功能目标 2：连通性 | 提供实时连通性（connectivity），让救援人员保持联系 | [7] |
-| 预期效果 | 提升救援人员在浓烟、低能见度环境下的表现 | [7] |
+| 提升即时视野 | 在浓烟中帮助救援人员看清前方 | [1][2][7] |
+| 提升通讯能力 | 让救援人员保持联系 | [1][2][7] |
+| 技术组合 | 人工智能 + 增强现实（AR） | [1][2] |
+| 产品形式 | 起初设计成需要额外下载的 App。导师建议改为"直接整合至操作系統中的原生功能"，实用性大幅提升 | [2] |
+| 设备通信 | 开发中用到了团队之前没接触过的蓝牙技术，并解决了"訊號傳輸失敗"的问题 | [2] |
 
-Otis 项目页面对它的描述要点：real-time visibility（实时可视性）+ connectivity（连通性），用于 smoke-filled, low-visibility situations（浓烟、低能见度场景）[7]。
+### 开发过程
+
+1. **访问真实用户**：访问前线消防员，找到"在烟里失去方向感和时间感"这个具体痛点 [2]
+2. **缩小范围**：一开始的目标是"涵蓋各種自然災害"，在 Otis 导师引导下聚焦到山火和建筑物火灾 [2]
+3. **团队决策**：团队在"做地震还是做火灾"上有分歧。队长 Sophie 引导大家找共同点，最后选了火灾：既能满足工程方面的技术挑战，又能讲出动人的故事 [2]
+4. **改进产品形式**：从独立 App 改为系统原生功能 [2]
+5. **攻克技术难点**：从零学习蓝牙，解决信号传输失败的问题 [2]
+
+### 团队
+
+- 受访学生：林汶萱（Sophie，队长）、陈鸿辉（Jeffrey）[2]
+- 学校老师：梁 Sir [2]
+- Otis 义工导师：Sara、Joey 等 [2]
+- 校长：连镇邦 [1][2]
 
 ## 获奖情况
 
-| 奖项 / 奖金 | 内容 | 来源 |
+| 队伍 | 奖项 | 奖金 | 来源 |
+|---|---|---|---|
+| Team A（AI + AR 救援系统） | 大中华区冠军 + 全球并列冠军（即港媒说的"双料冠军"） | 273,000 港元 | [1][2] |
+| Team B（Nexus） | 大中华区亚军 | 117,000 港元 | [1][2] |
+| 学校合计 | | 390,000 港元，用于 STEM 教育 | [1] |
+
+英文报道写每所冠军学校获 35,000 美元资助 [4][5]，按约 7.8 港元兑 1 美元计算，正好等于 273,000 港元。
+
+## 同校另一支队伍：Team B「Nexus」（大中华区亚军）
+
+| 项目 | 内容 | 来源 |
 |---|---|---|
-| 全球名次 | 与希腊雅典 Geniko Lyceum Filothei 并列全球冠军 | [1][2][4] |
-| 港媒报道 | "全球双料冠军及大中华区亚军" | [5] |
-| 奖金（英文报道） | 每所冠军学校获 35,000 美元 STEM 教育资助 | [3][4] |
-| 奖金（港媒报道） | 合计近 39 万港元，用于 STEAM 教育 | [5] |
+| 定位 | B2G（企业对政府）救援产品，目标是突破"黄金救援一小时"，口号"No Puff Left Behind" | [2] |
+| 功能 1 | 用 AI 预测水浸黑点 | [2] |
+| 功能 2 | 在未知环境中规划最佳路线 | [2] |
+| 功能 3 | 低能见度下识别人体的数码视觉 | [2] |
+| 功能 4 | 舒缓灾民情绪 | [2] |
+| 团队分工 | 修读 ICT 的同学负责编程，修读 BFS 的同学负责市场调研和预算 | [2] |
+| 关键转折 | 第一个原型的简报效果不好，团队花了三小时反思，推翻原方案，从零做出 Nexus | [2] |
+| 验证方式 | 接触第一线应急人员收集真实数据，验证产品的实用性 | [2] |
 
-## 另一所并列冠军
+受访学生：丘皓然（Adrian）、卢子谦（Cardi）[2]。
 
-希腊雅典 Geniko Lyceum Filothei：带 AI 的容器，监测降雨变化和由此带来的水位变化，用于洪水风险预警 [4]。
+## 另一所全球并列冠军
 
-## 待补充（下一步可查）
+希腊雅典 Geniko Lyceum Filothei：带 AI 的容器，监测降雨变化和由此带来的水位变化，用于洪水风险预警 [5]。
 
-以下细节在已读到的公开报道中还没找到，查到后补进本文：
+## 待补充
 
-- 硬件形态：AR 眼镜、头盔还是其他设备
-- 用了哪些传感器（如热成像摄像头）
-- AI 具体做什么（识别环境、导航、识别被困者等）以及用了什么模型
-- 有没有做原型、测试或用户访谈（如访问消防员）
-- 团队成员与指导老师
+已读的报道中还没写到以下细节：
 
-最可能有这些细节的来源：HK01 报道全文 [5]、Otis 香港中文新闻稿 [6]、李兆基书院官网或社交媒体。
+- 硬件形态：AR 眼镜、头盔还是手机等其他设备（报道只提到 AR、蓝牙和"系统原生功能"）
+- AI 具体做什么（如在烟雾中识别环境或人体、导航）以及用了什么模型
+- 原型的完成程度和测试方式
+
+可以继续查：李兆基书院官网或社交媒体、Otis 香港的 Facebook / LinkedIn、比赛视频。
 
 ## 对我们 2027 项目的参考
 
 今年主题：以 AI 为核心、面向老龄化人群的包容性出行。
 
-1. **场景具体**：冠军项目只针对一个人群（救援人员）和一个场景（浓烟现场）。我们也可以挑一个具体的老年人出行场景，例如视力下降的老人夜间外出，或者独自乘电梯。
-2. **AI 是核心**：AI 负责看清和识别环境，AR 负责把结果显示给人。去掉 AI 方案就不成立，正好对应评分标准"STEM 与 AI 的应用"。
-3. **价值一句话讲清**："看得见、联系得上"。我们的方案也需要一句评委一听就懂的价值描述。
-4. **借助现有技术**：AR 设备已经有商用产品，方案落地的可信度更高，对应评分标准"可应用性"。
+1. **先访问真实用户**：冠军团队的核心痛点（"失去方向感和时间感"）来自访问消防员，Team B 也找应急人员收集了真实数据。我们应该尽早访问长者和照顾者，找到一个具体、真实的痛点。
+2. **主动缩小范围**：两支队伍都从"所有自然灾害"收窄到一两个场景。我们也要从"老年人出行"收窄到一个具体场景，例如视力下降的老人夜间外出，或者独自乘电梯。
+3. **AI 是核心**：AI 负责理解环境，AR 负责把结果显示给人。去掉 AI 方案就不成立，正好对应评分标准"STEM 与 AI 的应用"。
+4. **产品形式贴近用户习惯**：导师建议把独立 App 改为系统原生功能，因为救援人员没时间另外打开一个 App。长者同样不擅长下载和切换 App，这一点对我们更关键。
+5. **技术和故事兼顾**：Team A 选火灾，是因为它既有技术难度，又能讲出动人的故事。评委既看技术，也看展示。
+6. **敢于推倒重来**：Team B 原型的简报效果不好，就推翻重做，最后拿了大中华区亚军。8 周项目期内，要留出时间试讲、听反馈、做修改。
+7. **分工发挥专长**：Team B 让编程的同学和做市场调研的同学各管一块。我们队里不会编程的同学可以负责调研、访谈、预算和故事。
 
 ## 来源
 
-1. Elevator World, "Greece and HK SAR Students Win Otis' 2026 Made to Move Communities Challenge", 2026-05. https://elevatorworld.com/news/daily-news/greece-and-hk-sar-students-win-otis-2026-made-to-move-communities-challenge/
-2. Otis Investors, "Otis Announces Global Winners in 2026 Made to Move Communities™ Challenge", 2026-05-06. https://otisinvestors.com/news/news-details/2026/Otis-Announces-Global-Winners-in-2026-Made-to-Move-Communities-Challenge/default.aspx
-3. Morningstar（转载 PR Newswire 英文新闻稿）, 2026-05-06. https://www.morningstar.com/news/pr-newswire/20260506ne51819/otis-announces-global-winners-in-2026-made-to-move-communities-challenge
-4. Stock Titan, "Otis names 2026 Made to Move Communities winners", 2026-05-06. https://www.stocktitan.net/news/OTIS/otis-announces-global-winners-in-2026-made-to-move-communities-tm-s7fxhunqx93c.html
-5. HK01,《港生研AI與AR救援系統奪奧的斯全球雙料冠軍 展現AI時代解難力》, 2026-05. https://www.hk01.com/社會新聞/60361621/港生研ai與ar救援系統奪奧的斯全球雙料冠軍-展現ai時代解難力
-6. PR Newswire 中文新闻稿（Otis 香港）：香港青年協會李兆基書院學生榮獲奧的斯 Made to Move Communities™ 全球學生挑戰賽冠軍, 2026-05-07. https://www.prnewswire.com/apac/zh/news-releases/-made-to-move-communities--302764030.html
+1. PR Newswire 中文新闻稿（奥的斯电梯（香港）有限公司）：《香港青年協會李兆基書院學生榮獲奧的斯 Made to Move Communities™ 全球學生挑戰賽冠軍》，2026-05-07。https://www.prnewswire.com/apac/zh/news-releases/-made-to-move-communities--302764030.html
+2. 香港01（特約內容），王玥晨：《港生研AI與AR救援系統奪奧的斯全球雙料冠軍　展現AI時代解難力》，2026-07-02。https://www.hk01.com/社會新聞/60361621/港生研ai與ar救援系統奪奧的斯全球雙料冠軍-展現ai時代解難力
+3. Otis Investors, "Otis Announces Global Winners in 2026 Made to Move Communities™ Challenge", 2026-05-06. https://otisinvestors.com/news/news-details/2026/Otis-Announces-Global-Winners-in-2026-Made-to-Move-Communities-Challenge/default.aspx
+4. Morningstar（转载 PR Newswire 英文新闻稿）, 2026-05-06. https://www.morningstar.com/news/pr-newswire/20260506ne51819/otis-announces-global-winners-in-2026-made-to-move-communities-challenge
+5. Stock Titan, "Otis names 2026 Made to Move Communities winners", 2026-05-06. https://www.stocktitan.net/news/OTIS/otis-announces-global-winners-in-2026-made-to-move-communities-tm-s7fxhunqx93c.html
+6. Elevator World, "Greece and HK SAR Students Win Otis' 2026 Made to Move Communities Challenge", 2026-05. https://elevatorworld.com/news/daily-news/greece-and-hk-sar-students-win-otis-2026-made-to-move-communities-challenge/
 7. Otis, Made to Move Communities™ 项目页面. https://www.otis.com/en/us/our-company/social-impact/mtmc
